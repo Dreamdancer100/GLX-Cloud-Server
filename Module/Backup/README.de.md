@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Bildschirmfoto
+
+<a href="../../screenshots/modul-backup.png"><img src="../../screenshots/modul-backup.png" width="100%" alt="GLX Backup"></a>
+
 ## 📖 Über GLX Backup
 
 ### Sicherungen für deine ganze Cloud

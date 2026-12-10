@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-studio.png"><img src="../../screenshots/modul-studio.png" width="100%" alt="GLX Studio"></a>
+
 ## 📖 About GLX Studio
 
 ### Edit pictures and PDFs in your cloud

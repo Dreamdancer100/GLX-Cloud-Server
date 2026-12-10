@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-radio.png"><img src="../../screenshots/modul-radio.png" width="100%" alt="GLX Radio"></a>
+
 ## 📖 About GLX Radio
 
 ### Your internet radio in your cloud

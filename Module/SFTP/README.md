@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-sftp.png"><img src="../../screenshots/modul-sftp.png" width="100%" alt="GLX SFTP"></a>
+
 ## 📖 About GLX SFTP
 
 ### Your server logins in your cloud

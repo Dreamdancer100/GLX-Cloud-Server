@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Bildschirmfoto
+
+<a href="../../screenshots/modul-kontakte.png"><img src="../../screenshots/modul-kontakte.png" width="100%" alt="GLX Kontakte"></a>
+
 ## 📖 Über GLX Kontakte
 
 ### Deine Kontakte in deiner eigenen Cloud

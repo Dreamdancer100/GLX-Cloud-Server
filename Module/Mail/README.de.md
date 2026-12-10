@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Bildschirmfoto
+
+<a href="../../screenshots/modul-mail.png"><img src="../../screenshots/modul-mail.png" width="100%" alt="GLX Mail"></a>
+
 ## 📖 Über GLX Mail
 
 ### Dein Mailprogramm in deiner eigenen Cloud

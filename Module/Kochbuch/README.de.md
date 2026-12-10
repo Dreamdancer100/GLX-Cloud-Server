@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Bildschirmfoto
+
+<a href="../../screenshots/modul-kochbuch.png"><img src="../../screenshots/modul-kochbuch.png" width="100%" alt="GLX Kochbuch"></a>
+
 ## 📖 Über GLX Kochbuch
 
 ### Deine Rezepte in deiner eigenen Cloud

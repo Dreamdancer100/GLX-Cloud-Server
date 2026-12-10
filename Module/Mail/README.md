@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-mail.png"><img src="../../screenshots/modul-mail.png" width="100%" alt="GLX Mail"></a>
+
 ## 📖 About GLX Mail
 
 ### Your mail program in your own cloud

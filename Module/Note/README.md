@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-note.png"><img src="../../screenshots/modul-note.png" width="100%" alt="GLX Note"></a>
+
 ## 📖 About GLX Note
 
 ### Your text editor in your cloud

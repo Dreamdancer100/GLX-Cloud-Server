@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-mail-guard.png"><img src="../../screenshots/modul-mail-guard.png" width="100%" alt="GLX Mail Guard"></a>
+
 ## 📖 About GLX Mail Guard
 
 ### Spam protection for your mail server

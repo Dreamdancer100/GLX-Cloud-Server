@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-notizblock.png"><img src="../../screenshots/modul-notizblock.png" width="100%" alt="GLX Notizblock"></a>
+
 ## 📖 About GLX Notepad
 
 ### Your notes in your own cloud

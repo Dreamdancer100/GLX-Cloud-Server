@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-kalender.png"><img src="../../screenshots/modul-kalender.png" width="100%" alt="GLX Kalender"></a>
+
 ## 📖 About GLX Calendar
 
 ### Your calendar in your own cloud

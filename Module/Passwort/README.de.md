@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Bildschirmfoto
+
+<a href="../../screenshots/modul-passwort.png"><img src="../../screenshots/modul-passwort.png" width="100%" alt="GLX Passwort"></a>
+
 ## 📖 Über GLX Passwort
 
 ### Deine Passwörter in deiner eigenen Cloud

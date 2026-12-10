@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Bildschirmfoto
+
+<a href="../../screenshots/modul-notizblock.png"><img src="../../screenshots/modul-notizblock.png" width="100%" alt="GLX Notizblock"></a>
+
 ## 📖 Über GLX Notizblock
 
 ### Deine Notizen in deiner eigenen Cloud

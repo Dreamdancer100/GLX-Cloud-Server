@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-media.png"><img src="../../screenshots/modul-media.png" width="100%" alt="GLX Media"></a>
+
 ## 📖 About GLX Media
 
 ### Your GLX Media Server in your cloud

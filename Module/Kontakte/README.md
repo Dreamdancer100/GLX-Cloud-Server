@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Screenshot
+
+<a href="../../screenshots/modul-kontakte.png"><img src="../../screenshots/modul-kontakte.png" width="100%" alt="GLX Kontakte"></a>
+
 ## 📖 About GLX Contacts
 
 ### Your contacts in your own cloud
