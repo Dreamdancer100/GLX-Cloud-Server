@@ -23,6 +23,20 @@
 
 ---
 
+## 📸 Bildschirmfotos
+
+<p>
+<a href="../screenshots/01-startseite.png"><img src="../screenshots/01-startseite.png" width="49%" alt="Startseite" title="Startseite"></a>
+<a href="../screenshots/02-menue.png"><img src="../screenshots/02-menue.png" width="49%" alt="Menü mit allen Programmen" title="Menü mit allen Programmen"></a>
+<a href="../screenshots/03-dateien.png"><img src="../screenshots/03-dateien.png" width="49%" alt="Dateien" title="Dateien"></a>
+<a href="../screenshots/04-icloud-fotos.png"><img src="../screenshots/04-icloud-fotos.png" width="49%" alt="iCloud-Fotos sichern" title="iCloud-Fotos sichern"></a>
+<a href="../screenshots/05-konto-menue.png"><img src="../screenshots/05-konto-menue.png" width="49%" alt="Konto-Menü" title="Konto-Menü"></a>
+<a href="../screenshots/06-hilfe.png"><img src="../screenshots/06-hilfe.png" width="49%" alt="Hilfe" title="Hilfe"></a>
+<a href="../screenshots/07-beschreibung.png"><img src="../screenshots/07-beschreibung.png" width="49%" alt="Beschreibung" title="Beschreibung"></a>
+<a href="../screenshots/08-setup.png"><img src="../screenshots/08-setup.png" width="49%" alt="Setup-Menü" title="Setup-Menü"></a>
+<a href="../screenshots/09-einstellungen.png"><img src="../screenshots/09-einstellungen.png" width="49%" alt="Einstellungen-Menü" title="Einstellungen-Menü"></a>
+</p>
+
 ## 📖 Über GLX Cloud Server
 
 ### Deine eigene Cloud, auf deinem eigenen Server

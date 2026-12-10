@@ -23,6 +23,20 @@
 
 ---
 
+## 📸 Screenshots
+
+<p>
+<a href="../screenshots/01-startseite.png"><img src="../screenshots/01-startseite.png" width="49%" alt="Start page" title="Start page"></a>
+<a href="../screenshots/02-menue.png"><img src="../screenshots/02-menue.png" width="49%" alt="Menu with all programs" title="Menu with all programs"></a>
+<a href="../screenshots/03-dateien.png"><img src="../screenshots/03-dateien.png" width="49%" alt="Files" title="Files"></a>
+<a href="../screenshots/04-icloud-fotos.png"><img src="../screenshots/04-icloud-fotos.png" width="49%" alt="iCloud Photos backup" title="iCloud Photos backup"></a>
+<a href="../screenshots/05-konto-menue.png"><img src="../screenshots/05-konto-menue.png" width="49%" alt="Account menu" title="Account menu"></a>
+<a href="../screenshots/06-hilfe.png"><img src="../screenshots/06-hilfe.png" width="49%" alt="Help" title="Help"></a>
+<a href="../screenshots/07-beschreibung.png"><img src="../screenshots/07-beschreibung.png" width="49%" alt="Description" title="Description"></a>
+<a href="../screenshots/08-setup.png"><img src="../screenshots/08-setup.png" width="49%" alt="Setup menu" title="Setup menu"></a>
+<a href="../screenshots/09-einstellungen.png"><img src="../screenshots/09-einstellungen.png" width="49%" alt="Settings menu" title="Settings menu"></a>
+</p>
+
 ## 📖 About GLX Cloud Server
 
 ### Your own cloud, on your own server
