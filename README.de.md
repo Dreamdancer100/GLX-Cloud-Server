@@ -62,6 +62,7 @@ Klick auf einen Namen, dann kommst du zur ausführlichen Beschreibung, und von d
 <a href="screenshots/01-startseite.png"><img src="screenshots/01-startseite.png" width="49%" alt="Startseite" title="Startseite"></a>
 <a href="screenshots/02-menue.png"><img src="screenshots/02-menue.png" width="49%" alt="Menü mit allen Programmen" title="Menü mit allen Programmen"></a>
 <a href="screenshots/03-dateien.png"><img src="screenshots/03-dateien.png" width="49%" alt="Dateien" title="Dateien"></a>
+<a href="screenshots/10-fotos.png"><img src="screenshots/10-fotos.png" width="49%" alt="Fotos" title="Fotos"></a>
 <a href="screenshots/04-icloud-fotos.png"><img src="screenshots/04-icloud-fotos.png" width="49%" alt="iCloud-Fotos sichern" title="iCloud-Fotos sichern"></a>
 <a href="screenshots/05-konto-menue.png"><img src="screenshots/05-konto-menue.png" width="49%" alt="Konto-Menü" title="Konto-Menü"></a>
 <a href="screenshots/06-hilfe.png"><img src="screenshots/06-hilfe.png" width="49%" alt="Hilfe" title="Hilfe"></a>

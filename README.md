@@ -62,6 +62,7 @@ Click a name for the full description; "Back" brings you here again.
 <a href="screenshots/01-startseite.png"><img src="screenshots/01-startseite.png" width="49%" alt="Start page" title="Start page"></a>
 <a href="screenshots/02-menue.png"><img src="screenshots/02-menue.png" width="49%" alt="Menu with all programs" title="Menu with all programs"></a>
 <a href="screenshots/03-dateien.png"><img src="screenshots/03-dateien.png" width="49%" alt="Files" title="Files"></a>
+<a href="screenshots/10-fotos.png"><img src="screenshots/10-fotos.png" width="49%" alt="Photos" title="Photos"></a>
 <a href="screenshots/04-icloud-fotos.png"><img src="screenshots/04-icloud-fotos.png" width="49%" alt="iCloud Photos backup" title="iCloud Photos backup"></a>
 <a href="screenshots/05-konto-menue.png"><img src="screenshots/05-konto-menue.png" width="49%" alt="Account menu" title="Account menu"></a>
 <a href="screenshots/06-hilfe.png"><img src="screenshots/06-hilfe.png" width="49%" alt="Help" title="Help"></a>
