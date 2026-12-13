@@ -25,7 +25,7 @@
 
 ### All modules in one package
 
-With the GLX Cloud Modules Complete Package you get all programs for your GLX Cloud Server at once: Notepad, Calendar, Contacts, Cookbook, Password, Mail, Studio, SFTP, Radio, Note, Mail Guard and Backup. Buy once, use forever, no subscription.
+With the GLX Cloud Modules Complete Package you get all programs for your GLX Cloud Server at once: Notepad, Calendar, Contacts, Cookbook, Password, Mail, Studio, SFTP, Radio, Note, Mail Guard, Chat and Backup. Buy once, use forever, no subscription.
 
 ### Everything you know from Nextcloud, and more
 

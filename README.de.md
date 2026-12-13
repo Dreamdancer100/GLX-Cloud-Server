@@ -39,8 +39,9 @@ Klick auf einen Namen, dann kommst du zur ausführlichen Beschreibung, und von d
 
 | | Programm | Kurz | Version | Preis |
 |---|---|---|---|---|
-| <img src="icons/vollpaket.png" width="56"> | **[GLX Cloud Module Komplettpaket](Module/Komplettpaket/README.de.md)** | Alle Module für deinen GLX Cloud Server in einem Paket: Notizblock, Kalender, Kontakte, Kochbuch, Passwort, Mail, Studio, SFTP, Radio, Note, Mail Guard und Backup. | – | 69,99 € einmalig |
+| <img src="icons/vollpaket.png" width="56"> | **[GLX Cloud Module Komplettpaket](Module/Komplettpaket/README.de.md)** | Alle Module für deinen GLX Cloud Server in einem Paket: Notizblock, Kalender, Kontakte, Kochbuch, Passwort, Mail, Studio, SFTP, Radio, Note, Mail Guard, Chat und Backup. | – | 69,99 € einmalig |
 | <img src="icons/backup.png" width="56"> | **[GLX Backup](Module/Backup/README.de.md)** | GLX Backup sichert deine ganze GLX Cloud: voll, inkrementell oder differentiell nach Zeitplan, AES-256-verschlüsselt auf USB, NAS, SFTP, FTPS, WebDAV oder Nextcloud, mit Prüfung und einfacher Wiederherstellung. | 0.1.1 | 7,99 € einmalig |
+| <img src="icons/chat.png" width="56"> | **[GLX Chat](Module/Chat/README.de.md)** | GLX Chat ist dein eigener Messenger mit dem Umfang von Telegram in deiner GLX Cloud: Gruppen, Kanäle, Dateien, Sprachnachrichten und Bots fürs Smart Home. | 0.2.3 | 7,99 € einmalig |
 | <img src="icons/kalender.png" width="56"> | **[GLX Kalender](Module/Kalender/README.de.md)** | GLX Kalender bringt deine Termine in deine eigene GLX Cloud: Monat, Woche und Liste, Import aus Nextcloud oder ICS-Datei und CalDAV für iPhone, Android, Thunderbird und GLX Mail. | 0.2.2 | 7,99 € einmalig |
 | <img src="icons/kochbuch.png" width="56"> | **[GLX Kochbuch](Module/Kochbuch/README.de.md)** | GLX Kochbuch sammelt deine Rezepte in deiner eigenen GLX Cloud: mit Bildern, Zutaten und Schritten, Rezepte von Webseiten übernehmen und Umzug von Nextcloud Cookbook mit allen Bildern. | 0.1.1 | 7,99 € einmalig |
 | <img src="icons/kontakte.png" width="56"> | **[GLX Kontakte](Module/Kontakte/README.de.md)** | GLX Kontakte bringt dein Adressbuch in deine eigene GLX Cloud: mehrere Adressbücher, CardDAV für iPhone, Android, Thunderbird und GLX Mail, Import aus Nextcloud, GLX Mail Server, vCard, CSV und LDIF. | 0.2.2 | 7,99 € einmalig |
@@ -95,7 +96,7 @@ Lege Konten für deine Familie oder dein Team an und fasse sie in Gruppen zusamm
 
 ### Deine Programme in einem Menü
 
-In der Cloud laufen GLX-Programme als Module: Notizblock, Kalender, Kontakte, Kochbuch, Passwort, Mail, Studio, SFTP, Radio, Note, Media, Mail Guard und Backup. Media ist kostenlos, jedes andere Modul kaufst du einmal für 7,99 € und hast es für immer, oder alle zusammen im Vollpaket. Du installierst sie mit einem Klick unter Setup › Lizenzen / Module und findest sie danach alle im Cloud-Menü. Kalender und Kontakte sprechen CalDAV und CardDAV, so verbinden sich auch iPhone, Android und Thunderbird.
+In der Cloud laufen GLX-Programme als Module: Notizblock, Kalender, Kontakte, Kochbuch, Passwort, Mail, Studio, SFTP, Radio, Note, Media, Mail Guard, Chat und Backup. Media ist kostenlos, jedes andere Modul kaufst du einmal für 7,99 € und hast es für immer, oder alle zusammen im Vollpaket. Du installierst sie mit einem Klick unter Setup › Lizenzen / Module und findest sie danach alle im Cloud-Menü. Kalender und Kontakte sprechen CalDAV und CardDAV, so verbinden sich auch iPhone, Android und Thunderbird.
 
 ### Schon gekaufte GLX-Programme kostenlos verknüpfen
 

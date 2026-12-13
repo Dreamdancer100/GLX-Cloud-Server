@@ -62,7 +62,7 @@ Lege Konten für deine Familie oder dein Team an und fasse sie in Gruppen zusamm
 
 ### Deine Programme in einem Menü
 
-In der Cloud laufen GLX-Programme als Module: Notizblock, Kalender, Kontakte, Kochbuch, Passwort, Mail, Studio, SFTP, Radio, Note, Media, Mail Guard und Backup. Media ist kostenlos, jedes andere Modul kaufst du einmal für 7,99 € und hast es für immer, oder alle zusammen im Vollpaket. Du installierst sie mit einem Klick unter Setup › Lizenzen / Module und findest sie danach alle im Cloud-Menü. Kalender und Kontakte sprechen CalDAV und CardDAV, so verbinden sich auch iPhone, Android und Thunderbird.
+In der Cloud laufen GLX-Programme als Module: Notizblock, Kalender, Kontakte, Kochbuch, Passwort, Mail, Studio, SFTP, Radio, Note, Media, Mail Guard, Chat und Backup. Media ist kostenlos, jedes andere Modul kaufst du einmal für 7,99 € und hast es für immer, oder alle zusammen im Vollpaket. Du installierst sie mit einem Klick unter Setup › Lizenzen / Module und findest sie danach alle im Cloud-Menü. Kalender und Kontakte sprechen CalDAV und CardDAV, so verbinden sich auch iPhone, Android und Thunderbird.
 
 ### Schon gekaufte GLX-Programme kostenlos verknüpfen
 

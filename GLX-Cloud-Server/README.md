@@ -62,7 +62,7 @@ Create accounts for your family or your team and combine them into groups. Every
 
 ### Your programs in one menu
 
-GLX programs run in the cloud as modules: Notepad, Calendar, Contacts, Cookbook, Password, Mail, Studio, SFTP, Radio, Note, Media, Mail Guard and Backup. Media is free, every other module is a one-time purchase of €7.99 and yours forever, or get all of them in the complete package. Install them with one click under Setup › Licences / Modules. Calendar and Contacts speak CalDAV and CardDAV, so iPhone, Android and Thunderbird connect too.
+GLX programs run in the cloud as modules: Notepad, Calendar, Contacts, Cookbook, Password, Mail, Studio, SFTP, Radio, Note, Media, Mail Guard, Chat and Backup. Media is free, every other module is a one-time purchase of €7.99 and yours forever, or get all of them in the complete package. Install them with one click under Setup › Licences / Modules. Calendar and Contacts speak CalDAV and CardDAV, so iPhone, Android and Thunderbird connect too.
 
 ### Link GLX programs you already own for free
 

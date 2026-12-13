@@ -25,7 +25,7 @@
 
 ### Alle Module für deine eigene Cloud in einem Paket
 
-Mit dem GLX Cloud Module Komplettpaket bekommst du alle Programme für deinen GLX Cloud Server auf einmal: Notizblock, Kalender, Kontakte, Kochbuch, Passwort, Mail, Studio, SFTP, Radio, Note, Mail Guard und Backup. Einmal kaufen, für immer nutzen, ganz ohne Abo.
+Mit dem GLX Cloud Module Komplettpaket bekommst du alle Programme für deinen GLX Cloud Server auf einmal: Notizblock, Kalender, Kontakte, Kochbuch, Passwort, Mail, Studio, SFTP, Radio, Note, Mail Guard, Chat und Backup. Einmal kaufen, für immer nutzen, ganz ohne Abo.
 
 ### Alles, was du von Nextcloud kennst, und mehr
 
