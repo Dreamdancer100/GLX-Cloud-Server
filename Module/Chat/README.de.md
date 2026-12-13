@@ -24,6 +24,10 @@
 
 ---
 
+## 📸 Bildschirmfoto
+
+<a href="../../screenshots/modul-chat.png"><img src="../../screenshots/modul-chat.png" width="100%" alt="GLX Chat"></a>
+
 ## 📖 Über GLX Chat
 
 ### Dein eigener Messenger
